@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.bin
+*.7z
+*.exe
+*.elf
+*.hex
+*.png
+glyphs/
+firmware/
