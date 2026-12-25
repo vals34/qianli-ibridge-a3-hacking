@@ -4,7 +4,7 @@ Community notes and tools for inspecting and patching fonts and images in the **
 
 **This repository is not affiliated with, endorsed by, or related to QIANLI (潜力 / 深圳市长顺教育科技有限公司).** It does **not** include vendor firmware, installer binaries (`mAi.exe`, `Updata.exe`), reconstructed or decompiled source, or extracted glyph/image dumps. Bring your own dump from a device you own.
 
-Scripts and documentation in this repository are released under the [MIT License](LICENSE).
+Scripts and documentation in this repository are released under the [MIT License with Anthropic Exclusion](LICENSE).
 
 A related discussion is in [r/hardwarehacking](https://www.reddit.com/r/hardwarehacking/comments/1x3a4hu).
 
